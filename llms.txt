@@ -1,0 +1,9 @@
+# LWN 世界ニュース
+
+> 世界各国のトップニュースを国別に日本語で比較できる日刊サイト。現地日付で当日の記事のみを掲載し、各記事は出典媒体へのリンク付き。見出しは自動翻訳を含む。
+
+## 柱ページ
+- [トップ（本日号）](https://ruirui-kouno.github.io/lwn-news/)
+- [このサイトについて・読み方](https://ruirui-kouno.github.io/lwn-news/about.html)
+- [出典一覧](https://ruirui-kouno.github.io/lwn-news/sources.html)
+- [過去号アーカイブ](https://ruirui-kouno.github.io/lwn-news/archive.html)
